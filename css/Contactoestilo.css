@@ -97,3 +97,7 @@ body {
 .buton:hover {
     transform: scale(1.1);
 }
+.contacto {
+    box-sizing: border-box;
+}
+

@@ -12,21 +12,7 @@ h2{
     display: flex;
     padding-left: 50px;
 }
-body {
-  animation: rotate-bg-color 10s infinite;
-}
 
-@keyframes rotate-bg-color {
-    0% {
-    background-color: black;
-  }
-    20% {
-    background-color: rgb(71, 69, 69);
-  }
-    100%{
-    background-color: black;
-  }
-}
 .fondo{
     width: 85%;
     max-width: 1200px;
@@ -41,4 +27,21 @@ body{
     background-image: url(../img/newyork.jpg);
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .contenedor img {
+        max-width: 80%;
+        width: 80%;
+    }
+    .pactores {
+        width: 100%;
+        padding-left: 0;
+        display: block;
+        line-height: 1.6;
+    }
 }
