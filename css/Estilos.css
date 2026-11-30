@@ -163,22 +163,68 @@ img, iframe, video {
     margin-right: 0;
 }
 
+
+#menu-toggle {
+    display: none;
+}
+
+
+.hamburguesa {
+    display: none;
+    width: 32px;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.hamburguesa span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
 @media (max-width: 600px) {
+
     header {
-        flex-direction: column;
-        padding: 10px 12px 16px;
-    }
-
-    header nav {
-        justify-content: center;
-        width: 100%;
-    }
-
-    header nav{
-        display: flex;
         flex-wrap: wrap;
-        gap: 8px;
+        justify-content: space-between;
     }
+
+
+    .hamburguesa {
+        display: flex;
+    }
+
+    .menu-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    #menu-toggle:checked ~ .menu-links {
+        display: flex;
+    }
+
+    #menu-toggle:checked + .hamburguesa span:first-child {
+        transform: translateY(10px) rotate(45deg);
+    }
+
+    #menu-toggle:checked + .hamburguesa span:nth-child(2) {
+        opacity: 0;
+    }
+
+    #menu-toggle:checked + .hamburguesa span:last-child {
+        transform: translateY(-10px) rotate(-45deg);
+    }
+
+}
+
+@media (max-width: 600px) {
 
     .boton {
         padding: 8px 12px;
@@ -232,4 +278,5 @@ img, iframe, video {
         height: auto;
     }
 }
+
 
