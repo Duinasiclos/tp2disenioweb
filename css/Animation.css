@@ -4,13 +4,13 @@ body {
 
 @keyframes rotate-bg-color {
     0% {
-    background-color: black;
+    background-color: rgb(19, 101, 194);
   }
     20% {
-    background-color: rgb(71, 69, 69);
+    background-color: rgb(153, 18, 18);
   }
   100% {
-    background-color: black;
+    background-color: rgb(19, 101, 194);
   }
 }
 
