@@ -2,7 +2,7 @@
     display: flex;
     padding-left: 50px;
     text-align: left;
-    width: 50%;
+    width: 250%;
 }
 h1{
     text-align: center;
@@ -11,6 +11,11 @@ h1{
 h2{
     display: flex;
     padding-left: 50px;
+}
+
+.imgact{
+        width: 30%;
+        max-width: 350px;
 }
 
 .fondo{
@@ -27,9 +32,13 @@ body{
     background-image: url(../img/newyork.jpg);
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: fixed;
 }
 
 @media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+    }
     .contenedor {
         flex-direction: column;
         align-items: stretch;
@@ -39,9 +48,13 @@ body{
         width: 80%;
     }
     .pactores {
-        width: 100%;
-        padding-left: 0;
-        display: block;
-        line-height: 1.6;
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      line-height: 1.6;
     }
 }
