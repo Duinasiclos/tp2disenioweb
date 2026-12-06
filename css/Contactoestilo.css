@@ -138,8 +138,7 @@ body {
     .campos textarea {
         grid-column: auto;
     }
-    .campos input,
-    .campos textarea {
+    .campos input, .campos textarea {
         padding: 15px;
     }
     .buton {
